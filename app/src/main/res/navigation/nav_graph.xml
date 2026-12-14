@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/clientesFragment">
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="ec.edu.istg.holaistg.ClientesFragment"
+        android:label="@string/clientes" />
+
+    <fragment
+        android:id="@+id/proveedoresFragment"
+        android:name="ec.edu.istg.holaistg.ProveedoresFragment"
+        android:label="@string/proveedores" />
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="ec.edu.istg.holaistg.ProductosFragment"
+        android:label="@string/productos">
+        <action
+            android:id="@+id/action_productos_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="ec.edu.istg.holaistg.DetalleFragment"
+        android:label="@string/detalle">
+        <argument
+            android:name="producto"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

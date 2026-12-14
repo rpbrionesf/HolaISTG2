@@ -1,12 +1,13 @@
 package ec.edu.istg.holaistg
 
 import android.os.Bundle
-import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MenuActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -19,26 +20,7 @@ class MenuActivity : AppCompatActivity() {
             insets
         }
 
-        if (savedInstanceState == null) {
-            mostrar(ClientesFragment(), pila = false)
-        }
-
-        findViewById<Button>(R.id.btnClientes).setOnClickListener {
-            mostrar(ClientesFragment())
-        }
-        findViewById<Button>(R.id.btnProveedores).setOnClickListener {
-            mostrar(ProveedoresFragment())
-        }
-        findViewById<Button>(R.id.btnProductos).setOnClickListener {
-            mostrar(ProductosFragment())
-        }
-    }
-
-    private fun mostrar(f: Fragment, pila: Boolean = true) {
-        val tx = supportFragmentManager.beginTransaction()
-            .setReorderingAllowed(true)
-            .replace(R.id.contenedor, f)
-        if (pila) tx.addToBackStack(null)
-        tx.commit()
+        val navHost = supportFragmentManager.findFragmentById(R.id.nav_host) as NavHostFragment
+        findViewById<BottomNavigationView>(R.id.bottom_nav).setupWithNavController(navHost.navController)
     }
 }

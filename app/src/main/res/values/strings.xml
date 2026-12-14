@@ -10,4 +10,5 @@
     <string name="clientes">Clientes</string>
     <string name="proveedores">Proveedores</string>
     <string name="productos">Productos</string>
+    <string name="detalle">Detalle del producto</string>
 </resources>
