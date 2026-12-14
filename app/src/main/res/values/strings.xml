@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">HolaISTG</string>
+    <string name="mis_contactos">Mis contactos</string>
+    <string name="como_llegar">Cómo llegar al ISTG</string>
+    <string name="compartir_con">Compartir contacto con…</string>
+    <string name="sin_app">No hay una app instalada que pueda abrir el mapa</string>
+
+    <string name="nombre_negocio">Ferretería ISTG</string>
+    <string name="lema_negocio">Clientes, proveedores y productos</string>
+    <string name="clientes">Clientes</string>
+    <string name="proveedores">Proveedores</string>
+    <string name="productos">Productos</string>
+</resources>
